@@ -33,4 +33,4 @@ build_flags = -D DEBUG=1
 ...
 ```
 
-**M66, MC60 Comming soon...**
+**M66, MC60, BG96, EC2x Comming soon...**
