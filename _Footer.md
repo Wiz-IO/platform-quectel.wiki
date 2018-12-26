@@ -1,1 +1,1 @@
-[WizIO](http://www.wizio.eu/)
+[WizIO](http://www.wizio.eu/) 2018 Georgi Angelov
