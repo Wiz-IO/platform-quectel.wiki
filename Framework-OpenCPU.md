@@ -19,6 +19,7 @@ tracker & tracing, automotive, energy...
 platform = quectel
 framework = opencpu
 board = bc66
+;build_flags = -D DEBUG=1
 ...
 ```
 
@@ -27,6 +28,7 @@ board = bc66
 platform = quectel
 framework = opencpu
 board = m66
+;build_flags = -D DEBUG=1
 ...
 ```
 
@@ -35,6 +37,7 @@ board = m66
 platform = quectel
 framework = opencpu
 board = mc60
+;build_flags = -D DEBUG=1
 ...
 ```
 
