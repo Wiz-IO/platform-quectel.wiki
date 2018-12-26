@@ -6,7 +6,7 @@
 * [Module MC60](https://www.quectel.com/product/mc60.htm) (GPRS + GPS)
 * [Module BC66](https://www.quectel.com/product/bc66.htm) (LPWA IoT LTE CAT/NB)
 
-## BC66, BC26 Standart version
+## BC66, BC26 Standart ( OpenCPU ) version
 
 ```ini
 [env:bc66]
