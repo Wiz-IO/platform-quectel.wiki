@@ -32,3 +32,5 @@ board_build.fw = BC66NBR01A04V01 ; firmware version
 build_flags = -D DEBUG=1
 ...
 ```
+
+**M66, MC60 Comming soon...**
