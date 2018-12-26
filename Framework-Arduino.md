@@ -20,7 +20,8 @@ board = bc66
 ## BC66 Extended version
 
 The extended API is dependent on firmware version. The API support direct calls to the core as freeRTOS, lvip, mbedtls, http, mqtt etc. API has soft protection of not correct versions... 
-Curently support BC66NBR01A04V01, in development is BC66NBR01A05V01
+
+**Curently support BC66NBR01A04V01**  _( BC66NBR01A05V01 in development )_
 
 ```ini
 [env:bc66-te-b]
