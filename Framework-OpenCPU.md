@@ -6,8 +6,11 @@ development. OpenCPU makes it possible to create innovative applications and emb
 Quectel GSM/GPRS modules to run without external MCU. It has been widely used in M2M field, such as
 tracker & tracing, automotive, energy...
 
-* [QUECTEL Home](https://www.quectel.com/) 
-* [Support](https://www.quectel.com/support/contact.htm)
+* [Quectel Home](https://www.quectel.com/) 
+* [Quectel Support](https://www.quectel.com/support/contact.htm)
+* [Module M66](https://www.quectel.com/product/m66.htm) (GPRS)
+* [Module MC60](https://www.quectel.com/product/mc60.htm) (GPRS + GPS)
+* [Module BC66](https://www.quectel.com/product/bg96.htm) (LPWA IoT LTE CAT/NB)
 
 ## Stable versions
 
