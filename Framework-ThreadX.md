@@ -4,6 +4,7 @@
 * [Quectel Support](https://www.quectel.com/support/contact.htm)
 
 ## BG96 - NOT READY
+**in development**
 
 ```ini
 [env:bg6]
@@ -14,4 +15,3 @@ board = bg96
 ...
 ```
 
-**in development**
