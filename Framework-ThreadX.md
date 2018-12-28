@@ -1,0 +1,17 @@
+**Quectel Arduino Framework for [PlatformIO](http://platformio.org)**
+
+* [Module BG96](https://www.quectel.com/product/bg96.htm) (GPRS + CAT/NB)
+* [Quectel Support](https://www.quectel.com/support/contact.htm)
+
+## BG96 - NOT READY
+
+```ini
+[env:bg6]
+platform = quectel
+framework = threadx
+board = bg96
+;build_flags = -D DEBUG=1
+...
+```
+
+**in development**
