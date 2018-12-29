@@ -5,6 +5,14 @@
 * [Module BC66](https://www.quectel.com/product/bc66.htm) (LPWA IoT LTE CAT/NB)
 * [Quectel Support](https://www.quectel.com/support/contact.htm)
 
+**BC66, BC26 ATTENTION:**
+* **If you upload application to module you lose standart AT command via uarts**
+* Update Firmware and **Make Backup of NVDM Fields**
+
+IoT Tool, [Backup] button, check-box "Backup", select file for backup (**use IMEI as name**), [Start] and keep the file
+
+## INI
+
 ## BC66, BC26 Standart ( OpenCPU ) version
 
 ```ini
