@@ -3,7 +3,7 @@
 
 [PlatformIO](https://platformio.org/) [is independent of the platform...](https://docs.platformio.org/en/latest/what-is-platformio.html)
 
-**Install**
+**Install Platform**
 
 PIO Home > Platforms > Advanced Installation > paste https://github.com/Wiz-IO/platform-quectel.git
 
