@@ -13,11 +13,9 @@ tracker & tracing, automotive, energy...
 * [Module BC66](https://www.quectel.com/product/bc66.htm) (LPWA IoT LTE CAT/NB)
 
 **BC66, BC26 ATTENTION:**
-* Update firmware version
-* Make Backup of NVDM Fields (module "eeprom")
-* IoT Tool, [Backup] button, check-box "Backup", select file for backup (**use IMEI as name**), [Start] and keep the file
-* Now you can start all and you can restore the module if need
-* Note: if you upload application to module you lose standart AT command via uarts (with backup file you can restore this)
+* **If you upload application to module you lose standart AT command via uarts (with backup file you can restore this)**
+* Update firmware version and Make Backup of NVDM Fields (module "eeprom") 
+IoT Tool, [Backup] button, check-box "Backup", select file for backup (**use IMEI as name**), [Start] and keep the file
 
 ## Stable versions
 
