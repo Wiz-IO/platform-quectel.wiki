@@ -5,6 +5,8 @@
 
 **Install Platform**
 
-PIO Home > Platforms > Advanced Installation > paste https://github.com/Wiz-IO/platform-quectel.git
+PIO Home > Platforms > Advanced Installation 
+
+paste https://github.com/Wiz-IO/platform-quectel.git
 
 ...
