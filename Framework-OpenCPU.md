@@ -14,8 +14,11 @@ tracker & tracing, automotive, energy...
 
 **BC66, BC26 ATTENTION:**
 * **If you upload application to module you lose standart AT command via uarts (with backup file you can restore this)**
-* Update firmware version and Make Backup of NVDM Fields (module "eeprom") 
+* Update Firmware and Make Backup of NVDM Fields (module "eeprom") 
+
 IoT Tool, [Backup] button, check-box "Backup", select file for backup (**use IMEI as name**), [Start] and keep the file
+
+## INI
 
 ## Stable versions
 
