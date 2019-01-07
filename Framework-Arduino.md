@@ -41,3 +41,21 @@ build_flags = -D DEBUG=1
 ```
 
 **M66, MC60, BG96, EC2x Comming soon...**
+
+**Example**
+```
+#include "Arduino.h"
+
+void setup(){
+    pinMode(LED_BUILTIN, OUTPUT);
+    Serial.begin(115200);
+    Serial.println("[SETUP] Quectel");    
+}
+
+void loop(){
+    static int led = 0;
+    digitalWrite(LED_BUILTIN, ++led ^ 1);
+    Serial.println("[LOOP]");
+    delay(5000);
+}
+```
