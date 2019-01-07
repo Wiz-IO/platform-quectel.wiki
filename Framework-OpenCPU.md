@@ -49,7 +49,7 @@ board = mc60
 ...
 ```
 
-##Example
+## Example
 ```C
 /*  WizIO 2018 Georgi Angelov
     http://www.wizio.eu/
