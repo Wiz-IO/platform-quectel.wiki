@@ -42,7 +42,7 @@ build_flags = -D DEBUG=1
 
 **M66, MC60, BG96, EC2x Comming soon...**
 
-##Example
+## Example
 ```C
 #include "Arduino.h"
 
