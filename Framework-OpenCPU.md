@@ -16,7 +16,9 @@ tracker & tracing, automotive, energy...
 
 First Update Firmware and **Make Backup of NVDM Fields**
 
-IoT Tool, [Backup] button, check-box "Backup", select file for backup (**use IMEI as name**), [Start] and keep the file
+* IoT Flash Tool, 
+* [Backup] button, check-box "Backup", select file for backup (**use IMEI as name**) 
+* [Start] and keep the file
 
 **If you upload application to module you lose standart AT command via uarts**
 
