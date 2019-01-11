@@ -23,6 +23,7 @@ First Update Firmware and **Make Backup of NVDM Fields**
 **If you upload application to module you lose standart AT command via uarts**
 
 ## How to restore AT command interface:
+**Solution 1**
 * Compile and Run this application
 * After success, start IoT Flash Tool and Format memory (Remove Application)
 * Physical Address: 0x8292000, Length: 0x4000
@@ -72,6 +73,10 @@ void proc_main_task(void) {
 }
 
 ```
+**Solution 2**
+* IoT Flash Tool - Upload NVM Backup
+* Remove Application: Format Physical Address: 0x8292000, Length: 0x4000
+* Done
 
 ## INI
 
