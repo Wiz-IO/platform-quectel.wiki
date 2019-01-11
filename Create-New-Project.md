@@ -18,7 +18,10 @@ board = bc66
 ;monitor_port = COM8
 ;monitor_speed = 115200
 ```
+SRC: add files ... whatever.c or whatever.cpp
 
-SRC: add whatever.c or whatever.cpp
+**PlatformIO Tasks**
 
-enjoy...
+Rebuilt IntelliSense Index (once)
+
+Build, Upoald, Enjoy...
