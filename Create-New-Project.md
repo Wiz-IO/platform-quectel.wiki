@@ -18,7 +18,7 @@ board = bc66
 ;monitor_port = COM8
 ;monitor_speed = 115200
 ```
-SRC: add files ... whatever.c or whatever.cpp
+**Project src folder:** Add files ... whatever.c or whatever.cpp
 
 **PlatformIO Tasks**
 
