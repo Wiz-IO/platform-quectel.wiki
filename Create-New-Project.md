@@ -2,16 +2,12 @@
 * [+ New Project]
 
 Project Wizard
+* enter Name
+* enter Board: m66 [or mc60, bc66]
+* enter Framework: opencpu, arduino - whatever
+* [Finish] 
 
-enter Name
-
-enter Board: m66 [or mc60, bc66]
-
-enter Framework: opencpu, arduino - whatever
-
-[Finish] 
-
-From created project open: platformio.ini and edit 'framework':
+From created project open: **platformio.ini** and edit 'framework':
 ```ini
 [env:bc66]
 platform = quectel
@@ -23,6 +19,6 @@ board = bc66
 ;monitor_speed = 115200
 ```
 
-SRC: add main.c or main.cpp
+SRC: add whatever.c or whatever.cpp
 
 enjoy...
