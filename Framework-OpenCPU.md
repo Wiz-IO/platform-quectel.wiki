@@ -12,7 +12,8 @@ tracker & tracing, automotive, energy...
 * [Module MC60](https://www.quectel.com/product/mc60.htm) (GPRS + GPS)
 * [Module BC66](https://www.quectel.com/product/bc66.htm) (LPWA IoT LTE CAT/NB)
 
-**BC66, BC26 ATTENTION:**
+## BC66, BC26 ATTENTION:
+
 First Update Firmware and **Make Backup of NVDM Fields**
 
 IoT Tool, [Backup] button, check-box "Backup", select file for backup (**use IMEI as name**), [Start] and keep the file
@@ -24,7 +25,7 @@ IoT Tool, [Backup] button, check-box "Backup", select file for backup (**use IME
 * After success, start IoT Flash Tool and Format memory (Remove Application)
 * Physical Address: 0x8292000, Length: 0x4000
 
-```
+```C
 /*  WizIO 2018 Georgi Angelov https://github.com/Wiz-IO */
 
 #include "custom_feature_def.h"
