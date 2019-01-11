@@ -23,9 +23,10 @@ First Update Firmware and **Make Backup of NVDM Fields**
 **If you upload application to module you lose standart AT command via uarts**
 
 ## How to restore AT command interface:
-* Compile and run this application
+* Compile and Run this application
 * After success, start IoT Flash Tool and Format memory (Remove Application)
 * Physical Address: 0x8292000, Length: 0x4000
+* Done
 
 ```C
 /*  WizIO 2018 Georgi Angelov https://github.com/Wiz-IO */
