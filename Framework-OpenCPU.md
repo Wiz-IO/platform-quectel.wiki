@@ -74,7 +74,7 @@ void proc_main_task(void) {
 
 ```
 **Solution 2**
-* IoT Flash Tool - Upload NVM Backup
+* IoT Flash Tool - Upload NVDM Backup
 * Remove Application: Format Physical Address: 0x8292000, Length: 0x4000
 * Done
 
