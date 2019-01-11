@@ -3,7 +3,7 @@
 
 Project Wizard
 * enter Name
-* enter Board: m66 [or mc60, bc66]
+* enter Board: m66 [or mc60, bc66 ... module name]
 * enter Framework: opencpu, arduino - whatever
 * [Finish] 
 
