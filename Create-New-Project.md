@@ -1,5 +1,7 @@
-* Open PlatformIO Home Page
-* [+ New Project]
+* Install VSCode
+* Install PlatformIO
+* Run VSCode
+* PlatformIO Home Page [+ New Project]
 
 Project Wizard
 * enter Name
@@ -7,18 +9,18 @@ Project Wizard
 * enter Framework: opencpu, arduino - whatever
 * [Finish] 
 
-From created project open: **platformio.ini** and edit 'framework':
+From created project open **platformio.ini** and edit keyword values:
 ```ini
-[env:bc66]
-platform = quectel
+[env:bc66] ; don`t touch
+platform = quectel ; don`t touch
 framework = opencpu ; arduino threadx openlinux
-board = bc66  
+board = bc66 ; or
 ;build_flags = -D DEBUG=1
-;upload_port = COM8 ;manual selection
+;upload_port = COM8 ; comm port manual selection
 ;monitor_port = COM8
 ;monitor_speed = 115200
 ```
-**Project src folder:** Add files ... whatever.c or whatever.cpp
+**Project src folder:** Add files ... whatever.c or whatever.cpp(for Arduino)
 
 **PlatformIO Tasks**
 
