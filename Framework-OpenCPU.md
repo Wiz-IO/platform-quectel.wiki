@@ -24,7 +24,7 @@ First Update Firmware and **Make Backup of NVDM Fields**
 
 ## How to restore AT command interface:
 **Solution 1**
-* Compile and Run this application
+* Compile and run this OpenCPU application
 * After success, start IoT Flash Tool and Format memory (Remove Application)
 * Physical Address: 0x8292000, Length: 0x4000
 * Done
