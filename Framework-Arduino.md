@@ -19,7 +19,9 @@ platform = quectel
 framework = arduino
 board = bc66
 ;build_flags = -D DEBUG=1
-...
+;upload_port = COM8
+;monitor_port = COM8
+;monitor_speed = 115200
 ```
 
 ## BC66 Extended version
