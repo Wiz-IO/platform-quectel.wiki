@@ -5,7 +5,7 @@
 
 Project Wizard
 * enter Name
-* enter Board: m66 [or mc60, bc66 ... module name]
+* enter Board: m66 _[or mc60, bc66 ... quectel module name]_
 * enter Framework: opencpu, arduino - whatever
 * [Finish] 
 
