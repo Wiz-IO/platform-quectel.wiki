@@ -83,7 +83,9 @@ platform = quectel
 framework = opencpu
 board = bc66
 ;build_flags = -D DEBUG=1
-...
+;upload_port = COM8
+;monitor_port = COM8
+;monitor_speed = 115200
 ```
 
 ```ini
@@ -92,7 +94,9 @@ platform = quectel
 framework = opencpu
 board = m66
 ;build_flags = -D DEBUG=1
-...
+;upload_port = COM8
+;monitor_port = COM8
+;monitor_speed = 115200
 ```
 
 ```ini
@@ -101,7 +105,9 @@ platform = quectel
 framework = opencpu
 board = mc60
 ;build_flags = -D DEBUG=1
-...
+;upload_port = COM8
+;monitor_port = COM8
+;monitor_speed = 115200
 ```
 
 ## Example
