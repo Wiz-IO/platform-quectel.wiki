@@ -34,8 +34,10 @@ platform = quectel
 framework = arduino
 board = bc66-te-b
 board_build.fw = BC66NBR01A04V01 ; firmware version
-build_flags = -D DEBUG=1
-...
+;build_flags = -D DEBUG=1
+;upload_port = COM8
+;monitor_port = COM8
+;monitor_speed = 115200
 ```
 
 **M66, MC60, BG96, EC2x Comming soon...**
