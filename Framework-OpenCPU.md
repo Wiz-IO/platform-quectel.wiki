@@ -22,7 +22,7 @@ First Update Firmware and **Make Backup of NVDM Fields**
 
 **If you upload application to module you lose standart AT command via uarts**
 
-## How to restore AT command interface:
+## How to restore BC66 AT command interface:
 **Solution 1**
 * Compile and run this OpenCPU application
 * After success, start IoT Flash Tool and Format memory (Remove Application)
