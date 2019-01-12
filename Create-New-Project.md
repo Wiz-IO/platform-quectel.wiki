@@ -1,7 +1,7 @@
 * [Install VSCode](https://code.visualstudio.com/download)
 * [Install PlatformIO](https://platformio.org/platformio-ide)
 * Run VSCode
-* [Install Platform](https://github.com/Wiz-IO/platform-quectel/wiki/PLATFORM-QUECTEL#quectel-development-platform-for-platformio)
+* [Install platform-quectel](https://github.com/Wiz-IO/platform-quectel/wiki/PLATFORM-QUECTEL#quectel-development-platform-for-platformio)
 * PlatformIO Home Page [+ New Project]
 
 Project Wizard
