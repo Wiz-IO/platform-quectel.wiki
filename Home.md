@@ -22,5 +22,5 @@
 * ### BG96 (ThreadX) (Arduino)
 * BG36 (chine version)
 
-> # (...) in development_
+> # (...) in development
 
