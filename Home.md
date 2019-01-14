@@ -1,17 +1,17 @@
 ### Welcome to the platform-quectel wiki!
 
 # OS:
-* Windows
-* Linux
-* Mac ?
+* **Windows**
+* **Linux**
+* Mac ???
 
 # Platforms:
-* **Arduino **
+* Arduino
 * OpenCPU
 * OpenLinux
 * ThreadX
 
-Modules:
+# Modules:
 * BC66 [**OpenCPU, Arduino**]
 * M66 [**OpenCPU**]
 * MC66 [**OpenCPU**]
