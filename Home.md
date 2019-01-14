@@ -6,10 +6,10 @@
 * Mac ???
 
 # Platforms:
-* ### Arduino 
+* ### (Arduino) 
 * ### OpenCPU
-* OpenLinux
-* ThreadX
+* (OpenLinux)
+* (ThreadX)
 
 # Modules:
 * ### BC66 OpenCPU, Arduino
