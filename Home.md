@@ -12,15 +12,15 @@
 * ThreadX
 
 # Modules:
-* ### BC66 [**OpenCPU, Arduino**]
+* ### BC66 OpenCPU, Arduino
 * ### BC26 (Chine version)
-* ### M66 [**OpenCPU**, _Arduino_]
+* ### M66 OpenCPU (Arduino)
 * ### M26 (Chine version)
-* ### MC60 [**OpenCPU**, _Arduino_]
+* ### MC60 OpenCPU (Arduino)
 * ### MC20 (Chine version)
-* ### EC2x [OpenLinux_, Arduino]
-* ### BG96 [ThreadX_, Arduino]
-* ### BG36 (Chine version)
+* ### EC2x (OpenLinux) (Arduino)
+* ### BG96 (ThreadX) (Arduino)
+* ### BG36 (chine version)
 
-> **bold NOW** _italic in development_
+> (...) in development_
 
