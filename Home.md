@@ -7,7 +7,7 @@
 
 # Platforms:
 * Arduino
-* OpenCPU
+* ### OpenCPU
 * OpenLinux
 * ThreadX
 
