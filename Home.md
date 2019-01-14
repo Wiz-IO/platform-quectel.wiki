@@ -25,7 +25,7 @@
 > # (...) in development
 
 # Road Map
-* Arduino for BC66NBR01A04V01
+* Arduino for BC66NBR01A05V01 - Extended version (normal version work)
 * Arduino for M66
 * Arduino for MC60
 * OpenLinux for EC20, EC21, EC25
