@@ -13,14 +13,14 @@
 
 # Modules:
 * ### BC66 [**OpenCPU, Arduino**]
-* ### _BC26 (Chine version)_
+* ### BC26 (Chine version)
 * ### M66 [**OpenCPU**, _Arduino_]
-* ### _M26 (Chine version)_
+* ### M26 (Chine version)
 * ### MC60 [**OpenCPU**, _Arduino_]
-* ### _MC20 (Chine version)_
-* ### EC2x [_OpenLinux_, _Arduino_]
-* ### BG96 [_ThreadX_, _Arduino_]
-* ### _BG36 (Chine version)_
+* ### MC20 (Chine version)
+* ### EC2x [OpenLinux_, Arduino]
+* ### BG96 [ThreadX_, Arduino]
+* ### BG36 (Chine version)
 
 > **bold NOW** _italic in development_
 
