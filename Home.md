@@ -20,7 +20,7 @@
 * MC20 (Chine version)
 * ### EC2x (OpenLinux) (Arduino)
 * ### BG96 (ThreadX) (Arduino)
-* ### BG36 (chine version)
+* BG36 (chine version)
 
 > (...) in development_
 
