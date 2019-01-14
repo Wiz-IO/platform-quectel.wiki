@@ -24,3 +24,12 @@
 
 > # (...) in development
 
+# Road Map
+* Arduino for BC66NBR01A04V01
+* Arduino for M66
+* Arduino for MC60
+* OpenLinux for EC20, EC21, EC25
+* Arduino for EC20, EC21, EC25
+* ThreadX for BG96
+* Arduino for BG96
+*
