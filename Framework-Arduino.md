@@ -28,14 +28,14 @@ board = bc66
 
 The extended API is dependent on firmware version. The API support direct calls to the core as freeRTOS, lvip, mbedtls, http, mqtt etc. API has soft protection of not correct versions... 
 
-**Curently support BC66NBR01A04V01**  _( BC66NBR01A05V01 in development )_
+**Curently support BC66NBR01A04V01 and BC66NBR01A05V01**
 
 ```ini
 [env:bc66-te-b]
 platform = quectel
 framework = arduino
 board = bc66-te-b
-board_build.fw = BC66NBR01A04V01 ; firmware version
+board_build.fw = BC66NBR01A04V01 ; firmware version, or BC66NBR01A05V01
 ;build_flags = -D DEBUG=1
 ;upload_port = COM8
 ;monitor_port = COM8
