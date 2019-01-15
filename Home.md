@@ -1,9 +1,9 @@
 # Welcome to the platform-quectel wiki!
 
 # OS:
-* ** Windows**
-* ** Linux**
-* ** macOS
+* **Windows**
+* **Linux**
+* **macOS
 
 # Platforms:
 * ### (Arduino) 
