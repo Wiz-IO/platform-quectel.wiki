@@ -3,7 +3,7 @@
 # OS:
 * **Windows**
 * **Linux**
-* Mac ???
+* **macOS
 
 # Platforms:
 * ### (Arduino) 
