@@ -25,7 +25,7 @@
 > # (...) in development
 
 # Road Map
-_the bottom is tested but I do not have time_
+_the bottom is tested, but I do not have time to add it...(step by step)_
 * Arduino for M66
 * Arduino for MC60
 * OpenLinux for EC20, EC21, EC25
