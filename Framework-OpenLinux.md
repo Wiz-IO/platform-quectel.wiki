@@ -7,6 +7,11 @@
 ## EC2x - NOT READY
 **in development**
 
+## Install
+OpenLinux "platform" is very big for auto-install, so:
+* Install [gcc-linaro-7.2.1-2017.11-i686-mingw32_arm-linux-gnueabi](https://releases.linaro.org/components/toolchain/binaries/7.2-2017.11/arm-linux-gnueabi/)
+* Put path_to_gcc/bin to PATH
+
 ```ini
 [env:ec2x]
 platform = quectel
