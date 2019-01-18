@@ -1,5 +1,5 @@
 **Quectel Arduino Framework for [PlatformIO](http://platformio.org)**
-
+* Added builder... framework comming soon...
 * [Module BG96](https://www.quectel.com/product/bg96.htm) (GPRS + CAT/NB)
 * [Quectel Support](https://www.quectel.com/support/contact.htm)
 
