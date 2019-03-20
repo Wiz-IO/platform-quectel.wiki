@@ -14,7 +14,7 @@ tracker & tracing, automotive, energy...
 
 ## BC66, BC26 ATTENTION:
 
-For Linux/macOS: drivers
+For Linux/macOS USB Drivers
 
 https://www.maxlinear.com/product/interface/uarts/usb-uarts/xr21v1412
 
