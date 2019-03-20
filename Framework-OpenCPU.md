@@ -14,6 +14,9 @@ tracker & tracing, automotive, energy...
 
 ## BC66, BC26 ATTENTION:
 
+For Linux/macOS: drivers
+https://github.com/Wiz-IO/platform-quectel/blob/master/builder/frameworks/opencpu_bc66.py#L59
+
 First Update Firmware and **Make Backup of NVDM Fields**
 
 * IoT Flash Tool, 
