@@ -53,7 +53,7 @@ monitor_speed = 115200
 void setup(){
     pinMode(LED_BUILTIN, OUTPUT);
     Serial.begin(115200);
-    Serial.println("[SETUP] Quectel");    
+    Serial.println("[SETUP] Arduino");    
 }
 
 void loop(){
