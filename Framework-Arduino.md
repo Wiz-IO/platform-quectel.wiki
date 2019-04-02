@@ -35,7 +35,10 @@ board = bc66
 platform = quectel
 framework = arduino
 board = bc66-te-b
-board_build.fw = BC66NBR01A04V01 ; firmware version, or BC66NBR01A05V01
+
+; board_build.fw = BC66NBR01A04V01 ; if is epmty BC66NBR01A04V01 is default 
+;board_build.fw = BC66NBR01A05V01
+
 ;build_flags = -D DEBUG=1
 ;upload_port = COM8
 ;monitor_port = COM8
