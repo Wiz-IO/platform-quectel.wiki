@@ -46,3 +46,7 @@ void loop(){
     delay(5000);
 }
 ```
+
+## Libraries
+
+Must support standart Arduino libraries as PubSubClient, MQTT-TLS, Adafruit_GFX, Adafruit_SSD1306, ... etc
