@@ -48,7 +48,7 @@ monitor_speed = 115200
 
 ## Example
 ```C
-#include "Arduino.h"
+#include <Arduino.h>
 
 void setup(){
     pinMode(LED_BUILTIN, OUTPUT);
