@@ -5,6 +5,10 @@
 * [Module BC66](https://www.quectel.com/product/bc66.htm) (LPWA IoT LTE CAT/NB) **in development**
 * [Quectel Support](https://www.quectel.com/support/contact.htm)
 
+## Libraries
+
+Must support standart Arduino libraries as PubSubClient, MQTT-TLS, Adafruit_GFX, Adafruit_SSD1306, ... etc
+
 ## BC66, BC26 ATTENTION
 
 [SEE MORE](https://github.com/Wiz-IO/platform-quectel/wiki/Framework-OpenCPU#bc66-bc26-attention)
@@ -46,7 +50,3 @@ void loop(){
     delay(5000);
 }
 ```
-
-## Libraries
-
-Must support standart Arduino libraries as PubSubClient, MQTT-TLS, Adafruit_GFX, Adafruit_SSD1306, ... etc
