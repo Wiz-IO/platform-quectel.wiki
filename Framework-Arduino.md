@@ -9,22 +9,7 @@
 
 [SEE MORE](https://github.com/Wiz-IO/platform-quectel/wiki/Framework-OpenCPU#bc66-bc26-attention)
 
-## INI
-
-## BC66, BC26 Standart ( OpenCPU ) version
-
-```ini
-[env:bc66]
-platform = quectel
-framework = arduino
-board = bc66
-;build_flags = -D DEBUG=1
-;upload_port = COM8
-;monitor_port = COM8
-;monitor_speed = 115200
-```
-
-## BC66 Extended version
+## INI for BC66 
 
 **The extended API is dependent on firmware version** The API support direct calls to the core as freeRTOS, lvip, mbedtls, http, mqtt etc. API has soft protection of not correct versions... 
 
@@ -36,16 +21,13 @@ platform = quectel
 framework = arduino
 board = bc66-te-b
 
-; board_build.fw = BC66NBR01A04V01 ; if is epmty BC66NBR01A04V01 is default 
+;board_build.fw = BC66NBR01A04V01 ; if is epmty - BC66NBR01A04V01 is default 
 ;board_build.fw = BC66NBR01A05V01
 
-;build_flags = -D DEBUG=1
 ;upload_port = COM8
 ;monitor_port = COM8
 ;monitor_speed = 115200
 ```
-
-**M66, MC60, BG96, EC2x Comming soon...**
 
 ## Example
 ```C
