@@ -24,13 +24,26 @@ Must support standart Arduino libraries as PubSubClient, MQTT-TLS, Adafruit_GFX,
 platform = quectel
 framework = arduino
 board = bc66-te-b
-
 ;board_build.fw = BC66NBR01A04V01 ; if is epmty - BC66NBR01A04V01 is default 
 ;board_build.fw = BC66NBR01A05V01
-
 ;upload_port = COM8
 ;monitor_port = COM8
 ;monitor_speed = 115200
+```
+## INI for M66 
+
+**Curently support M66FAR01A12BT1**
+
+```
+[env:m66]
+platform = quectel
+board = m66
+framework = arduino
+
+board_build.firmware = M66FAR01A12BT
+upload_port = COM12
+monitor_port = COM12
+monitor_speed = 115200
 ```
 
 ## Example
