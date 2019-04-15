@@ -1,3 +1,5 @@
+https://www.youtube.com/watch?v=JIvbUvgRH6k
+
 * [Install PlatformIO](https://platformio.org/platformio-ide)
 * Run VSCode
 * [Install platform-quectel](https://github.com/Wiz-IO/platform-quectel/wiki/PLATFORM-QUECTEL#quectel-development-platform-for-platformio)
