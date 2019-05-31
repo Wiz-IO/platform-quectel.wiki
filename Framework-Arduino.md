@@ -11,7 +11,7 @@ Must support standart Arduino libraries as PubSubClient, MQTT-TLS, Adafruit_GFX,
 
 ## BC66, BC26 ATTENTION
 
-[SEE MORE](https://github.com/Wiz-IO/platform-quectel/wiki/Framework-OpenCPU#bc66-bc26-attention)
+IMPORTANT [SEE MORE](https://github.com/Wiz-IO/platform-quectel/wiki/Framework-OpenCPU#bc66-bc26-attention)
 
 ## INI for BC66 
 
