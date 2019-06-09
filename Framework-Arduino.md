@@ -35,7 +35,7 @@ board = bc66-te-b
 
 **Curently support M66FAR01A12BT1**
 
-```
+```ini
 [env:m66]
 platform = quectel
 board = m66
@@ -51,7 +51,7 @@ monitor_speed = 115200
 
 **Curently support SDK2 (can work with SDK3xx and SDK4xx)**
 
-```
+```ini
 [env:bg96]
 platform = quectel
 board = bg96
