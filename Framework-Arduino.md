@@ -47,6 +47,22 @@ monitor_port = COM12
 monitor_speed = 115200
 ```
 
+## INI for BG96 
+
+**Curently support SDK2 (can work with SDK3xx and SDK4xx)**
+
+```
+[env:bg96]
+platform = quectel
+board = bg96
+framework = arduino
+
+;board_build.sdk = ; empty = SDK2 
+;upload_port = COM12 ; not ready
+monitor_port = COM12
+monitor_speed = 115200
+```
+
 ## Example
 ```C
 #include <Arduino.h>
