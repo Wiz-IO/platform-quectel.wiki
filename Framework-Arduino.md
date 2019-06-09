@@ -47,7 +47,7 @@ monitor_port = COM12
 monitor_speed = 115200
 ```
 
-## INI for BG96 
+## INI for BG96 - NOT READY
 
 **Curently support SDK2 (can work with SDK3xx and SDK4xx)**
 
