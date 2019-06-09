@@ -4,14 +4,15 @@
 * [Quectel Support](https://www.quectel.com/support/contact.htm)
 
 ## BG96 - NOT READY
-**in development**
+**Curently support SDK2 (can work with SDK3xx and SDK4xx)**
 
 ```ini
 [env:bg6]
 platform = quectel
 framework = threadx
 board = bg96
-;build_flags = -D DEBUG=1
+;board_build.sdk = ; empty = SDK2 
+;upload_port = COM12 ; not ready
 ...
 ```
 
