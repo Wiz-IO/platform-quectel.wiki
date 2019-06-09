@@ -3,6 +3,7 @@
 * [Module M66](https://www.quectel.com/product/m66.htm) (GPRS)
 * [Module MC60](https://www.quectel.com/product/mc60.htm) (GPRS + GPS) **in development**
 * [Module BC66](https://www.quectel.com/product/bc66.htm) (LPWA IoT LTE CAT/NB) 
+* [Module BG96](https://www.quectel.com/product/bg96.htm) (GPRS + CAT/NB + GPS) **in development, testing**
 * [Quectel Support](https://www.quectel.com/support/contact.htm)
 
 ## Libraries
