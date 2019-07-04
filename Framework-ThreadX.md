@@ -61,7 +61,7 @@ Begin project with **_wait SIM ready_** ... **qapi_Device_Info_Get(QAPI_DEVICE_I
 
 Reflash (slow) or Reflash only EFS ( fast, will explain later )
 
-# -= ARDUINO =-
+# ARDUINO Applications
 
 Tested with SDK2 
 * * BG96MAR02A07M1G_BETA0310A
