@@ -1,10 +1,10 @@
-## Quectel Framework for [PlatformIO](http://platformio.org)
+## Quectel BG96 Framework for [PlatformIO](http://platformio.org)
 * ThreadX is default API for user applications inside the modules with Qualcomm chipset
 * [Module BG96](https://www.quectel.com/product/bg96.htm) (GPRS + CAT/NB + GPS)
 * [Quectel Support](https://www.quectel.com/support/contact.htm)
 
 ## Firmwares and ThreadX SDK
-* **SDK2 used by default** ( 2.7.3.3 )
+* **SDK2 used by default** ( 2.7.3.3 ) modules labeled with BG96...R02...
 * * BG96MAR02A07M1G_BETA0310A
 * * BG96MAR02A09M1G_01.011.01.011 ( **recommended** )
 * SDK2831 (see SDK2 )
@@ -43,7 +43,7 @@ __attribute__((section(".library"))) int TXM_MODULE_THREAD_ENTRY(void) {
 }
 ```
 
-## Examples
+## Thread Examples
 * From SDK 
 
 ## NOTES
@@ -59,5 +59,28 @@ Begin project with **_wait SIM ready_** ... **qapi_Device_Info_Get(QAPI_DEVICE_I
 Reflash or Reflash only EFS ( later will explain )
 
 # ARDUINO
-blah blah
 
+Tested with SDK2 BG96MAR02A09M1G_01.011.01.011 ( **recommended** ) other - later
+
+
+## Create New Project
+* PlatformIO Home - New Project
+* * Name: <project-name>
+* * Board: bg96 ( search bg96 )
+* * Framework: ThreadX
+* * Тhe platform will create a **main.c**
+
+## Project INI file
+```ini
+[env:bg6]
+platform = quectel
+framework = arduino
+board = bg96
+;board_build.base = ; empty is 0x40000000
+;board_build.sdk =  ; empty is SDK2 
+;board_build.heap = ; empty is -D HEAP=1048576
+;monitor_port = COM1
+;monitor_speed = 115200
+```
+
+## Arduino Examples
