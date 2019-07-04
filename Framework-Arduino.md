@@ -47,9 +47,7 @@ monitor_port = COM12
 monitor_speed = 115200
 ```
 
-## [INI for BG96](https://github.com/Wiz-IO/platform-quectel/wiki/Framework-ThreadX#arduino-applications)
-
-**Curently support SDK2 (can work with SDK3xx and SDK4xx)**
+## INI for BG96 [more info](https://github.com/Wiz-IO/platform-quectel/wiki/Framework-ThreadX#arduino-applications)
 
 ```ini
 [env:bg96]
