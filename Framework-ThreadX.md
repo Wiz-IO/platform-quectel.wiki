@@ -58,3 +58,6 @@ Begin project with **_wait SIM ready_** ... **qapi_Device_Info_Get(QAPI_DEVICE_I
 
 Reflash or Reflash only EFS ( later will explain )
 
+## ARDUINO
+blah blah
+
