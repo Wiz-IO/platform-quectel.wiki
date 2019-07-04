@@ -11,6 +11,12 @@
 * SDK325 ( not tested, later ) MMU Enabled [ Memory Management Unit ]
 * SDK424 ( not tested, later ) MMU Enabled [ Memory Management Unit ]
 
+## Create New Project
+* PlatformIO Home - New Project
+* * Name: <project-name>
+* * Board: bg96 ( search bg96 )
+* * Framework: ThreadX
+
 ## Project INI file
 ```ini
 [env:bg6]
