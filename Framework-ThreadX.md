@@ -11,8 +11,7 @@
 * SDK325 ( not tested, later ) MMU Enabled [ Memory Management Unit ]
 * SDK424 ( not tested, later ) MMU Enabled [ Memory Management Unit ]
 
-## Firmware and Application Uploaders 
-* Ask Quectel
+## Documentations, Firmwares and Tools ask Quectel
 * QFlash
 * QEFS Explore
 
