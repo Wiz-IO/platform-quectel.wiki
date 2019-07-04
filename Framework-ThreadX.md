@@ -60,11 +60,12 @@ Begin project with **_wait SIM ready_** ... **qapi_Device_Info_Get(QAPI_DEVICE_I
 
 Reflash (slow) or Reflash only EFS ( fast, will explain later )
 
+# ARDUINO Applications 
+**Note: is in process, there may be bugs**
+
 ![Arduino Quectel BG96](https://raw.githubusercontent.com/Wiz-IO/LIB/master/images/quectel-bg96-arduino.jpg) 
 
-# ARDUINO Applications 
-
-**Note: is in process, there may be bugs**
+Video https://www.youtube.com/watch?v=OjdAD0WR6vw
 
 Tested with SDK2 
 * * BG96MAR02A07M1G_BETA0310A
