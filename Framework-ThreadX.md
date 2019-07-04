@@ -16,7 +16,7 @@
 * * Name: <project-name>
 * * Board: bg96 ( search bg96 )
 * * Framework: ThreadX
-* * Тhe platform will create a main.c - edit or use...
+* * Тhe platform will create a **main.c**
 
 ## Project INI file
 ```ini
