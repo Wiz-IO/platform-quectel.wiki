@@ -10,6 +10,7 @@
 * SDK2831 ( see SDK2 )
 * SDK325 ( not tested, later ) MMU Enabled [ Memory Management Unit ]
 * SDK424 ( not tested, later ) MMU Enabled [ Memory Management Unit ]
+* **UPLOADER: QEFS Explore** ( Windows, ask Quectel )
 
 ## Create New Project
 * PlatformIO Home - New Project
