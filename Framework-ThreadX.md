@@ -45,3 +45,13 @@ __attribute__((section(".library"))) int TXM_MODULE_THREAD_ENTRY(void) {
 
 ## Examples
 * From SDK 
+
+## NOTES
+
+Sometimes user app crash and can not be removed or upload new
+
+** Solution 1
+
+Begin project with wait SIM ready
+
+** Solution 2
