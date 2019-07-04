@@ -46,7 +46,7 @@ __attribute__((section(".library"))) int TXM_MODULE_THREAD_ENTRY(void) {
 ```
 
 ## Thread Examples
-* From SDK - LINK
+* From SDK 3 [LINK](https://github.com/Wiz-IO/platformio-quectel-examples/tree/master/ThreadX/bg96)
 
 ## NOTES
 
@@ -60,7 +60,7 @@ Begin project with **_wait SIM ready_** ... **qapi_Device_Info_Get(QAPI_DEVICE_I
 
 Reflash (slow) or Reflash only EFS ( fast, will explain later )
 
-# ARDUINO Applications
+# ARDUINO Applications ( is in process, there may be bugs )
 
 Tested with SDK2 
 * * BG96MAR02A07M1G_BETA0310A
