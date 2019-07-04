@@ -35,11 +35,10 @@ board = bg96
 
 ## The MAIN entry
 ```c
-__attribute__((section(".library"))) int TXM_MODULE_THREAD_ENTRY(void)
-{
-    while (1)
-    {
-        tx_thread_sleep(2000); 
+#include <txm_module.h>
+__attribute__((section(".library"))) int TXM_MODULE_THREAD_ENTRY(void) {
+    while (1) {
+        tx_thread_sleep(1000); 
     }
 }
 ```
