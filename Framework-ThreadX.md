@@ -38,7 +38,7 @@ board = bg96
 #include <txm_module.h>
 __attribute__((section(".library"))) int TXM_MODULE_THREAD_ENTRY(void) {
     while (1) {
-        tx_thread_sleep(1000); // ONLY in main thread
+        tx_thread_sleep(1000); // USE ONLY HERE
     }
 }
 ```
