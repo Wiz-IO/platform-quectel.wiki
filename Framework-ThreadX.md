@@ -13,7 +13,7 @@
 
 ## Create New Project
 * PlatformIO Home - New Project
-* * Name: project-name
+* * Name: { project-name }
 * * Board: bg96 ( search bg96 )
 * * Framework: ThreadX
 * * Тhe platform will create a **main.c**
@@ -65,10 +65,9 @@ Tested with SDK2 BG96MAR02A09M1G_01.011.01.011 ( **recommended** ) other - later
 
 ## Create New Project
 * PlatformIO Home - New Project
-* * Name: <project-name>
+* * Name: { project-name }
 * * Board: bg96 ( search bg96 )
-* * Framework: ThreadX
-* * Тhe platform will create a **main.c**
+* * Framework: Arduino
 
 ## Project INI file
 ```ini
