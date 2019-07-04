@@ -52,6 +52,6 @@ Sometimes user app crash and can not be removed or upload new
 
 **Solution 1**
 
-Begin project with _wait SIM ready_ **qapi_Device_Info_Get(QAPI_DEVICE_INFO_SIM_STATE_E ... )**
+Begin project with **_wait SIM ready_** ... **qapi_Device_Info_Get(QAPI_DEVICE_INFO_SIM_STATE_E ... )**
 
 **Solution 2**
