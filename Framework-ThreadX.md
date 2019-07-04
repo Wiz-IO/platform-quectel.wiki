@@ -33,3 +33,13 @@ board = bg96
 ;monitor_speed = 115200
 ```
 
+## The MAIN entry
+```c
+__attribute__((section(".library"))) int TXM_MODULE_THREAD_ENTRY(void)
+{
+    while (1)
+    {
+        tx_thread_sleep(2000); 
+    }
+}
+```
