@@ -3,7 +3,7 @@
 * [Module BG96](https://www.quectel.com/product/bg96.htm) (GPRS + CAT/NB + GPS)
 * [Quectel Support](https://www.quectel.com/support/contact.htm)
 
-## Firmwares and ThreadX SDK
+## Firmwares and Quectel BG96 ThreadX SDK
 * **SDK2 used by default** ( 2.7.3.3 ) modules labeled with BG96...R02...
 * * BG96MAR02A07M1G_BETA0310A
 * * **BG96MAR02A09M1G_01.011.01.011 ( recommended )**
