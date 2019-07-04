@@ -6,7 +6,7 @@
 ## Firmwares and ThreadX SDK
 * **SDK2 used by default** ( 2.7.3.3 ) modules labeled with BG96...R02...
 * * BG96MAR02A07M1G_BETA0310A
-* * BG96MAR02A09M1G_01.011.01.011 ( **recommended** )
+* * **BG96MAR02A09M1G_01.011.01.011 ( recommended** )
 * SDK2831 (see SDK2 )
 * SDK325 ( not tested, later ) MMU Enabled [ Memory Management Unit ]
 * SDK424 ( not tested, later ) MMU Enabled [ Memory Management Unit ]
