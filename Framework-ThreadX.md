@@ -50,8 +50,8 @@ __attribute__((section(".library"))) int TXM_MODULE_THREAD_ENTRY(void) {
 
 Sometimes user app crash and can not be removed or upload new
 
-** Solution 1
+**Solution 1**
 
 Begin project with wait SIM ready
 
-** Solution 2
+**Solution 2**
