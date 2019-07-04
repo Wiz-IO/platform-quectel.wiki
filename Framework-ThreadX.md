@@ -24,11 +24,9 @@
 platform = quectel
 framework = threadx
 board = bg96
-
 ;board_build.base = ; empty is 0x40000000
 ;board_build.sdk =  ; empty is SDK2 
 ;board_build.heap = ; empty is -D HEAP=1048576
-
 ;monitor_port = COM1
 ;monitor_speed = 115200
 ```
