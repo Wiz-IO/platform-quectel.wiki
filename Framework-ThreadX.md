@@ -62,7 +62,7 @@ Reflash (slow) or Reflash only EFS ( fast, will explain later )
 
 # ARDUINO Applications 
 
-**is in process, there may be bugs**
+** ... is in process, there may be bugs ... **
 
 Tested with SDK2 
 * * BG96MAR02A07M1G_BETA0310A
