@@ -1,8 +1,16 @@
 **Quectel Framework for [PlatformIO](http://platformio.org)**
-* PORT IS NOT READY... soon
 * ThreadX is default API for user applications inside the modules with Qualcomm chipset
 * [Module BG96](https://www.quectel.com/product/bg96.htm) (GPRS + CAT/NB + GPS)
 * [Quectel Support](https://www.quectel.com/support/contact.htm)
+
+## Firmwares and ThreadX SDK
+* SDK2 used by default (is 2.7.3.3)
+* * BG96MAR02A07M1G_BETA0310A
+* * BG96MAR02A09M1G_01.011.01.011 ( **recommended** )
+* SDK2831 (see SDK2 )
+* SDK325 ( not tested, later ) MMU Enabled [Memory Management Unit]
+* SDK424 ( not tested, later ) MMU Enabled [Memory Management Unit]
+
 
 
 ## BG96 
