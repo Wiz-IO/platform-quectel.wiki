@@ -8,21 +8,18 @@
 * * BG96MAR02A07M1G_BETA0310A
 * * BG96MAR02A09M1G_01.011.01.011 ( **recommended** )
 * SDK2831 (see SDK2 )
-* SDK325 ( not tested, later ) MMU Enabled [Memory Management Unit]
-* SDK424 ( not tested, later ) MMU Enabled [Memory Management Unit]
+* SDK325 ( not tested, later ) MMU Enabled [ Memory Management Unit ]
+* SDK424 ( not tested, later ) MMU Enabled [ Memory Management Unit ]
 
-
-
-## BG96 
-**Curently support SDK2 (can work with SDK3xx and SDK4xx)**
-
+## Project INI file
 ```ini
 [env:bg6]
 platform = quectel
 framework = threadx
 board = bg96
-;board_build.sdk = ; empty = SDK2 
-;upload_port = COM12 ; not ready
-...
+
+;board_build.base = ; empty is 0x40000000
+;board_build.sdk =  ; empty is SDK2 
+;board_build.heap = ; empty is -D HEAP=1048576
 ```
 
