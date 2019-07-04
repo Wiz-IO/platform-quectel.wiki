@@ -55,3 +55,6 @@ Sometimes user app crash and can not be removed or upload new
 Begin project with **_wait SIM ready_** ... **qapi_Device_Info_Get(QAPI_DEVICE_INFO_SIM_STATE_E ... )**
 
 **Solution 2**
+
+Reflash or Reflash only EFS ( later will explain )
+
