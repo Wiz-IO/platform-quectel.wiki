@@ -12,8 +12,9 @@
 * SDK424 ( not tested ) MMU Enabled 
 
 ## Documentations, Firmwares and Tools ask Quectel
-* QFlash
-* QEFS Explore
+* QFlash ( Windows )
+* QEFS Explore ( Windows )
+* Lunux uploader
 
 ## Create New Project
 * PlatformIO Home - New Project
