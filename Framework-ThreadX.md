@@ -59,7 +59,7 @@ Begin project with **_wait SIM ready_** ... **qapi_Device_Info_Get(QAPI_DEVICE_I
 
 **Solution 2**
 
-* Reflash (slow) or 
+* Reflash ( _slow _) or 
 * Reflash only EFS ( **fast** )
 * * Download [this python scrypt](https://github.com/Wiz-IO/platformio-quectel-examples/blob/master/ThreadX/bg96/BG96_CLEAN_EFS.py)
 * * and read the scrypt beginning for instructions
