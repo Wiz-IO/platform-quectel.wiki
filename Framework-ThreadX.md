@@ -98,7 +98,7 @@ board = bg96
 ## Arduino Examples
 * ( will more ) [LINK](https://github.com/Wiz-IO/platformio-quectel-examples/tree/master/Arduino/bg96)
 
-## ThreadX UNIX-LIKE (in process)
+## ThreadX UNIX-LIKE ( stdio library in process )
 
 ```c
 void http_get(const char *str_ip, const char *s_request)
