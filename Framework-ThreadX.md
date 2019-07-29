@@ -97,3 +97,35 @@ board = bg96
 
 ## Arduino Examples
 * ( will more ) [LINK](https://github.com/Wiz-IO/platformio-quectel-examples/tree/master/Arduino/bg96)
+
+## ThreadX UNIX-LIKE (in process)
+
+```c
+void http_get(const char *str_ip, const char *s_request)
+{
+    int sock = socket(AF_INET, SOCK_STREAM, 0);
+    printf("[SOC] Socket = %d\n", sock);
+    struct sockaddr_in address;
+    address.sin_addr.s_addr = inet_addr(str_ip);
+    address.sin_family = AF_INET;
+    address.sin_port = htons(80);
+    int rc = connect(sock, (struct sockaddr *)&address, sizeof(address));
+    printf("[SOC] Connect = %d\n", rc);
+    rc = write(sock, s_request, strlen(s_request));
+    printf("[SOC] Write = %d\n", rc);
+    rc = read(sock, http_buffer, sizeof(http_buffer));
+    printf("[SOC] Read = %d\n", rc);
+    printf("%.*s", sizeof(http_buffer), http_buffer);
+    rc = close(sock);
+    printf("[SOC] Close = %d\n", rc);
+}
+
+void TEST_SOCKET(void)
+{
+    printf("\n -= TEST SOCKET =-\n");
+    int dss = open("/dss/auto 1000", 0);
+    http_get(HOST_IP, HTTP_REQUEST);
+    close(dss);
+    printf("\n");
+}
+```
