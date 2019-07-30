@@ -123,7 +123,7 @@ void http_get(const char *str_ip, const char *s_request)
 void TEST_SOCKET(void)
 {
     printf("\n -= TEST SOCKET =-\n");
-    int dss = open("/dss/act", 0); // open Data-Call, default GPRS, IPv4
+    int dss = open("/dss/act", 0); // open Data-Call, default GPRS, IPv4, connect blocked
     http_get(HOST_IP, HTTP_REQUEST);
     close(dss);
     printf("\n");
