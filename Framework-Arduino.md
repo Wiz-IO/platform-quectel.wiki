@@ -25,8 +25,7 @@ IMPORTANT [SEE MORE](https://github.com/Wiz-IO/platform-quectel/wiki/Framework-O
 platform = quectel
 framework = arduino
 board = bc66-te-b
-;board_build.firmware = BC66R01A04V01 ; if is epmty - BC66R01A04V01 is default 
-;board_build.firmware = BC66R01A05V01
+;board_build.firmware = BC66R01A04V01, BC66R01A05V01, BC66R01A07 ; BC66R01A04V01 is default (empty)
 ;upload_port = COM8
 ;monitor_port = COM8
 ;monitor_speed = 115200
