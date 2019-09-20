@@ -18,7 +18,7 @@ IMPORTANT [SEE MORE](https://github.com/Wiz-IO/platform-quectel/wiki/Framework-O
 
 **The extended API is dependent on firmware version** The API support direct calls to the core as freeRTOS, lvip, mbedtls, http, mqtt etc. API has soft protection of not correct versions... 
 
-**Curently support BC66NBR01A04V01 and BC66NBR01A05V01**
+**Curently support BC66NBR01A04V01, BC66NBR01A05V01 and BC66NBR01A07**
 
 ```ini
 [env:bc66-te-b]
