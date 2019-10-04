@@ -82,6 +82,10 @@ void proc_main_task(void) {
 * Remove Application: Format Physical Address: 0x8292000, Length: 0x4000
 * Done
 
+**Solution 3**
+* IoT Flash Tool - Format all **dangerous** you will lost IMEI
+* Restore IMEI
+
 ## INI
 
 ## Stable versions
