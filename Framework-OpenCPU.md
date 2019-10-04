@@ -83,7 +83,7 @@ void proc_main_task(void) {
 * Done
 
 **Solution 3**
-* IoT Flash Tool - Format all: **[ dangerous ]** you will lost IMEI
+* IoT Flash Tool - Format all **[ dangerous solution ]** you will lost IMEI
 * Restore IMEI
 
 ## INI
