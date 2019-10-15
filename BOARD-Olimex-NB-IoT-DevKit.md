@@ -72,4 +72,5 @@ Cell mlts    "19/10/15,08:31:16+03", "DST +1 in use","A1 BG",0,"A1 BG",0,"+03"
 Elapsed: 2720 mili seconds
 ```
 
-[Other examples](https://github.com/Wiz-IO/platformio-quectel-examples/tree/master/Arduino/bc66)
+**Other examples** (Arduino)(https://github.com/Wiz-IO/platformio-quectel-examples/tree/master/Arduino/bc66)  
+(OpenCPU)[https://github.com/Wiz-IO/platformio-quectel-examples/tree/master/OpenCPU/bc66]
