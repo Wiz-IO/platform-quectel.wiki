@@ -41,6 +41,11 @@ OK
 +IP: 10.177.40.142
 ```
 
+#ATT: Before start OpenCPU or Arduino, make NVDM backup
+* Use **IoT Flash Tool**
+* [Backup] button, check-box "Backup", select file for backup (use IMEI as name)
+* [Start] and keep the file
+
 # Arduino
 ```ini
 [env:bc66]
