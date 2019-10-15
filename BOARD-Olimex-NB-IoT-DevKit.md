@@ -21,7 +21,7 @@ AT+CFUN=1
 AT+QSPCHSC=1
 
 //Set default APN for PDP context (required once)
-AT*MCGDEFCONT="IP","apn_from_operator"
+AT*MCGDEFCONT="IP","apn_from_operator" <---------- edit this
 
 //Reboot the module
 AT+QRST=1
