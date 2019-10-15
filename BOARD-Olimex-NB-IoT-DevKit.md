@@ -39,3 +39,15 @@ OK
 +IP: 10.177.40.142
 ```
 
+#Arduino
+```ini
+[env:bc66]
+platform = quectel
+board = Olimex-NB-IoT-DevKit
+framework = arduino
+;board_build.firmware = BC66R01A07 ; default board firmware is 4
+upload_port = COM18
+monitor_port = COM18
+monitor_speed = 115200
+```
+
