@@ -47,6 +47,8 @@ OK
 * [Start] and keep the file
 
 # Arduino
+**Curently support firmwares BC66NBR01A04V01, BC66NBR01A05V01 and BC66NBR01A07**
+
 ```ini
 [env:bc66]
 platform = quectel
