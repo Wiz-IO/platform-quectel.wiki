@@ -1,3 +1,5 @@
+[Olimex NB IoT DevKit](https://www.olimex.com/Products/IoT/NB-IoT/NB-IoT-DevKit/open-source-hardware)
+
 # Before Start
 
 ![OLIMEX](https://raw.githubusercontent.com/Wiz-IO/LIB/master/images/olimex-bc66.jpg)
