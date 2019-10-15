@@ -39,7 +39,7 @@ OK
 +IP: 10.177.40.142
 ```
 
-#Arduino
+# Arduino
 ```ini
 [env:bc66]
 platform = quectel
@@ -51,3 +51,21 @@ monitor_port = COM18
 monitor_speed = 115200
 ```
 
+[TEST EXAMPLE](https://github.com/Wiz-IO/platformio-quectel-examples/blob/master/Arduino/bc66/get_info/src/main.cpp)
+
+```
+Olimex-NB-IoT-DevKit
+Arduino      BC66NBR01A04
+IMEI         867997030329873
+UID          617711B0945FBC114EDCF9A30F35ECE5
+MCCMNC       28401
+IMSI         9284011911698783
+ICCID        89359011870169878300
+Rx level     -75 dbm
+Rx quality   0
+Rx access    6
+Cell cid     9610698
+Cell tac     199
+Cell mlts    "19/10/15,08:31:16+03", "DST +1 in use","A1 BG",0,"A1 BG",0,"+03"
+Elapsed: 2720 mili seconds
+```
