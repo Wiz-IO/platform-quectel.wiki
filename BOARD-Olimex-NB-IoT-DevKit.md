@@ -1,3 +1,5 @@
+**Store** [Comet Electronics](https://store.comet.bg/en/Catalogue/Product/51891/)
+
 **Store** [Olimex NB IoT DevKit](https://www.olimex.com/Products/IoT/NB-IoT/NB-IoT-DevKit/open-source-hardware)
 
 # Before Start
