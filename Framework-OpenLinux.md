@@ -1,4 +1,4 @@
-**Quectel Arduino Framework for [PlatformIO](http://platformio.org)**
+# OpenLinux and Arduino Framework Install notes
 
 * The framework make standart GNU application for Linux 2.6.x (float-soft)
 * [Module EC21](https://www.quectel.com/product/ec21.htm) (LTE + GPS)
