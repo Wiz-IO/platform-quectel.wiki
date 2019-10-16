@@ -13,7 +13,7 @@
 
 ![path](https://raw.githubusercontent.com/Wiz-IO/LIB/master/images/open-linux-path.png)
 
-## Firmwares
+## EC2x Firmwares
 * All with OpenLinux SDK
 
 ## INI default
