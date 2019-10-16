@@ -11,6 +11,8 @@
 * Open file C:\Users\USER_NAME\.platformio\packages\toolchain-gcc-ec25\package.json
 * Edit path to compiler folder "path": **"D:\\ARM\\gcc-linaro.....arm-linux-gnueabi"**
 
+![path](https://raw.githubusercontent.com/Wiz-IO/LIB/master/images/open-linux-path.png)
+
 ## Firmwares
 * All with OpenLinux SDK
 
