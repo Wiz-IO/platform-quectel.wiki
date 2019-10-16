@@ -12,12 +12,10 @@
 * Edit path to compiler folder "path":"D:\\ARM\\gcc-linaro.....arm-linux-gnueabi"
 
 
-## INI
+## INI default
 ```ini
 [env:ec2x]
 platform = quectel
 framework = openlinux
 board = ec2x
-;mdm = path_to_mdm9607_folder
-...
 ```
