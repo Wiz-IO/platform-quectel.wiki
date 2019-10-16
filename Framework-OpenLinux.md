@@ -1,4 +1,4 @@
-## Quectel OpenLinux and Arduino ( EC2x )
+## OpenLinux and Arduino ( EC2x )
 
 * The framework make standart GNU application for Linux 2.6.x ( float-soft )
 * [Module EC21](https://www.quectel.com/product/ec21.htm) (LTE + GPS)
