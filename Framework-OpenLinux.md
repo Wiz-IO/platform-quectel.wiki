@@ -11,6 +11,8 @@
 * Open file C:\Users\USER_NAME\.platformio\packages\toolchain-gcc-ec25\package.json
 * Edit path to compiler folder "path":"D:\\ARM\\gcc-linaro.....arm-linux-gnueabi"
 
+##Firmwares
+* All with OpenLinux SDK
 
 ## INI default
 ```ini
