@@ -55,8 +55,8 @@ board = bg96
 framework = arduino
 
 ;board_build.sdk = ; empty = SDK2 
-;upload_port = COM12 ; not ready
-monitor_port = COM12
+upload_port = COM34 ; select DM COM Port
+monitor_port = COM24 
 monitor_speed = 115200
 ```
 
