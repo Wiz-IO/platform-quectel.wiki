@@ -30,7 +30,7 @@ platform = quectel
 framework = threadx
 board = bg96
 upload_port   = COM34 ; select DM COM Port
-monitor_port  = COM24 
+monitor_port  = COM24 ; select module uart
 monitor_speed = 115200
 ;board_build.base = ; empty is 0x40000000
 ;board_build.sdk =  ; empty is SDK2, other SDK2831 SDK325 SDK424
@@ -89,11 +89,12 @@ Tested with SDK2
 platform = quectel
 framework = arduino
 board = bg96
+upload_port   = COM34 ; select DM COM Port
+monitor_port  = COM24 ; select module uart
+monitor_speed = 115200
 ;board_build.base = ; empty is 0x40000000
 ;board_build.sdk =  ; empty is SDK2 
 ;board_build.heap = ; empty is -D HEAP=1048576
-;monitor_port = COM1
-;monitor_speed = 115200
 ```
 
 ## Arduino Examples
