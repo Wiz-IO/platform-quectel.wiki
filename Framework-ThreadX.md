@@ -35,8 +35,6 @@ monitor_speed = 115200
 ;board_build.base = ; empty is 0x40000000
 ;board_build.sdk =  ; empty is SDK2, other SDK2831 SDK325 SDK424
 ;board_build.heap = ; empty is -D HEAP=1048576
-;monitor_port = COM1
-;monitor_speed = 115200
 ```
 
 ## The MAIN entry
