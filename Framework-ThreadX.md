@@ -58,11 +58,16 @@ _remark: attribute section library is used only for 'sorting' ... can be removed
 
 ## NOTES
 
-Sometimes user app crash and can not be removed or upload new
+Sometimes user application crash on developing ( MMU, NULL, allocate ... etc ) 
+
+and application can not be removed or upload new ...
 
 **Solution 1**
+Use SIM card as "key" 
 
-Begin project with **_wait SIM ready_** ... **qapi_Device_Info_Get(QAPI_DEVICE_INFO_SIM_STATE_E ... )**
+Begin project with **wait SIM ready** ... **qapi_Device_Info_Get(QAPI_DEVICE_INFO_SIM_STATE_E ... )**
+
+and next allocate resources. If app crash, remove sim, reset module and upload new app ...
 
 **Solution 2**
 
