@@ -8,13 +8,13 @@
 * * BG96MAR02A07M1G_BETA0310A
 * * **BG96MAR02A09M1G_01.011.01.011 ( recommended )**
 * SDK2831 ( see SDK2 )
-* _SDK325_ ( not tested ) MMU Enabled [ Memory Management Unit ]
+* _SDK325_ ( in progress ) MMU Enabled 
+* * BG96MAR03A03M1G_01.002.01.002
 * _SDK424_ ( not tested ) MMU Enabled 
 
 ## Documentations, Firmwares and Tools ask Quectel
 * QFlash ( Windows )
 * QEFS Explore ( Windows )
-* Lunux uploader
 
 ## Create New Project
 * PlatformIO Home - New Project
