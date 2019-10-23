@@ -9,7 +9,7 @@
 * * **BG96MAR02A09M1G_01.011.01.011 ( recommended )**
 * SDK2831 ( see SDK2 )
 * _SDK325_ ( in progress ) MMU Enabled 
-* * BG96MAR03A03M1G_01.002.01.002
+* * BG96MAR03A03M1G_01.002.01.002 ( in progress )
 * _SDK424_ ( not tested ) MMU Enabled 
 
 ## Documentations, Firmwares and Tools ask Quectel
@@ -29,9 +29,14 @@
 platform = quectel
 framework = threadx
 board = bg96
-upload_port   = COM34 ; select DM COM Port
-monitor_port  = COM24 ; select module uart
+
+; select DM COM Port
+upload_port   = COM12 
+
+; select module uart
+monitor_port  = COM34 
 monitor_speed = 115200
+
 ;board_build.base = ; empty is 0x40000000
 ;board_build.sdk =  ; empty is SDK2, other SDK2831 SDK325 SDK424
 ;board_build.heap = ; empty is -D HEAP=1048576
