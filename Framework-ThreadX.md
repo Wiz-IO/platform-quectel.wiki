@@ -22,7 +22,7 @@
 * * Name: { project-name }
 * * Board: bg96 _( search bg96 )_
 * * Framework: **ThreadX**
-* * Тhe platform will create a **main.c**
+* * Тhe platform will create as template **main.c**
 
 ## Project INI file
 ```ini
