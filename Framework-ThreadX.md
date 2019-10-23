@@ -13,7 +13,7 @@
 * _SDK424_ ( not tested ) MMU Enabled 
 
 ## Documentations, Firmwares and Tools ask Quectel
-* Integrated application uploader ( Windows & Unix-like)
+* Integrated application uploader ( Windows & Unix-like )
 * QFlash ( Windows )
 * QEFS Explore ( Windows )
 
