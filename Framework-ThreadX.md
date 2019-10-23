@@ -63,9 +63,10 @@ Sometimes user application crash on developing ( MMU, NULL, allocate ... etc )
 and application can not be removed or upload new ...
 
 **Solution 1**
+
 Use SIM card as "key" 
 
-Begin project with **wait SIM ready** ... **qapi_Device_Info_Get(QAPI_DEVICE_INFO_SIM_STATE_E ... )**
+begin project with **wait SIM ready** ... **qapi_Device_Info_Get(QAPI_DEVICE_INFO_SIM_STATE_E ... )**
 
 and next allocate resources. If app crash, remove sim, reset module and upload new app ...
 
