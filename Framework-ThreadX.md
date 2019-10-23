@@ -52,7 +52,7 @@ __attribute__((section(".library"))) int TXM_MODULE_THREAD_ENTRY(void) {
     }
 }
 ```
-_remark: attribute section library is used only for 'sorting', can be removed_
+_remark: attribute section library is used only for 'sorting' ... can be removed_
 ## Thread Examples
 * From SDK 3 [LINK](https://github.com/Wiz-IO/platformio-quectel-examples/tree/master/ThreadX/bg96)
 
