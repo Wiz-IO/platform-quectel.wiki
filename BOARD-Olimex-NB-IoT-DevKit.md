@@ -6,7 +6,7 @@
 
 ![OLIMEX](https://raw.githubusercontent.com/Wiz-IO/LIB/master/images/olimex-bc66.jpg)
 
-**Check firmware and update if need**
+# Check firmware and update if need
 ```
 ATI
 ATIQuectel_Ltd
