@@ -104,8 +104,8 @@ board = bg96
 upload_port   = COM34 ; select DM COM Port
 monitor_port  = COM24 ; select module uart
 monitor_speed = 115200
-;board_build.base = ; empty is 0x40000000
-;board_build.sdk =  ; empty is SDK2 
+;board_build.base = ; empty is 0x40000000 or 0x43000000
+;board_build.sdk =  ; empty is SDK2 or SDK2831 SDK325 SDK424 
 ;board_build.heap = ; empty is -D HEAP=1048576
 ```
 
