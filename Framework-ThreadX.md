@@ -4,13 +4,13 @@
 * [Quectel Support](https://www.quectel.com/support/contact.htm)
 
 ## Firmwares and Quectel BG96 ThreadX SDK
-* **SDK2 used by default ( recommended  )** (2.7.3.3) firmwares labeled with BG96...R02...
+* **SDK2 used by default ( recommended  )** (2.7.3.3) firmwares labeled with BG96...**R02**...
 * * BG96MAR02...ALL
 * * **BG96MAR02A09M1G_01.011.01.011 ( recommended )**
 * SDK2831 ( see SDK2 )
-* _SDK325_ ( in progress ) MMU Enabled 
+* _SDK325_ ( in progress ) MMU Enabled (..R03..)
 * * BG96MAR03A03M1G_01.002.01.002 ( in progress )
-* _SDK424_ ( not tested ) MMU Enabled 
+* _SDK424_ ( not tested ) MMU Enabled (..R04..)
 
 ## Documentations, Firmwares and Tools ask Quectel
 * Integrated application uploader ( Windows & Unix-like )
