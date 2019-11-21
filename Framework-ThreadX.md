@@ -89,10 +89,6 @@ _note: in process, there may be bugs_
 
 Video https://www.youtube.com/watch?v=OjdAD0WR6vw
 
-Tested with SDK2 
-* * BG96MAR02A07M1G_BETA0310A
-* * **BG96MAR02A09M1G_01.011.01.011 ( recommended )**
-* other - later
 
 ## Create New Project
 * PlatformIO Home - New Project
