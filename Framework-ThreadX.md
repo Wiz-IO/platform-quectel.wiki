@@ -77,7 +77,7 @@ and next allocate resources. If app crash, remove sim, reset module and upload n
 
 **Solution 2**
 
-* Reflash ( _slow_ )
+* Full Reflash ( _slow_ )
 * Reflash only EFS ( **fast** )
 * * Download [this python scrypt](https://github.com/Wiz-IO/platformio-quectel-examples/blob/master/ThreadX/bg96/BG96_CLEAN_EFS.py)
 * * and read the scrypt beginning for instructions
