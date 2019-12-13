@@ -17,6 +17,7 @@ tracker & tracing, automotive, energy...
 For Linux/macOS USB Drivers
 
 https://www.maxlinear.com/product/interface/uarts/usb-uarts/xr21v1412
+https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/all#linux
 
 First Update Firmware and **Make Backup of NVDM Fields**
 
