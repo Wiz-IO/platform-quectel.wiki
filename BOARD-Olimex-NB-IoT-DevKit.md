@@ -4,7 +4,7 @@
 
 **Hardware documents** [LINK](https://github.com/OLIMEX/NB-IoT/tree/master/HARDWARE)
 
-[!pin-outs](https://github.com/OLIMEX/NB-IoT/blob/master/HARDWARE/NB-IoT-DevKit-pinout.png)
+![pin-outs](https://github.com/OLIMEX/NB-IoT/blob/master/HARDWARE/NB-IoT-DevKit-pinout.png)
 
 # Before Start
 
