@@ -49,7 +49,7 @@ OK
 ```
 # Linux drivers, tools... 
 
-In order to use Olimex NB-IoT-Devkit with linux based OS you must have the following driver installed
+In order to use Olimex NB-IoT-Devkit with Linux based OS you must have the following driver installed
 
 https://github.com/OLIMEX/ch340-dkms
 
