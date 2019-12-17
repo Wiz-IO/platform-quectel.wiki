@@ -47,6 +47,16 @@ OK
 +CEREG: 1,"00C7","0092A5CA",9,0,0,"00100011","01000100"
 +IP: 10.177.40.142
 ```
+# Linux drivers, tools... 
+
+In order to use Olimex NB-IoT-Devkit with linux based OS you must have the following driver installed
+
+https://github.com/OLIMEX/ch340-dkms "
+
+To restore AT firmware on Olimex NB-IoT Devkit, please follow the instructions in the link bellow
+
+https://github.com/OLIMEX/NB-IoT/tree/master/SOFTWARE/AT_restore_tool
+
 
 # ATTENTION
 
