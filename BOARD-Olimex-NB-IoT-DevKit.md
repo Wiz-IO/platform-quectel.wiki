@@ -2,6 +2,10 @@
 
 **Store** [Olimex NB IoT DevKit](https://www.olimex.com/Products/IoT/NB-IoT/NB-IoT-DevKit/open-source-hardware)
 
+**Hardware documents** [LINK](https://github.com/OLIMEX/NB-IoT/tree/master/HARDWARE)
+
+[!pin-outs](https://github.com/OLIMEX/NB-IoT/blob/master/HARDWARE/NB-IoT-DevKit-pinout.png)
+
 # Before Start
 
 ![OLIMEX](https://raw.githubusercontent.com/Wiz-IO/LIB/master/images/olimex-bc66.jpg)
