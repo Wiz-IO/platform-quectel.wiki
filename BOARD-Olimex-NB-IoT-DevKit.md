@@ -51,7 +51,7 @@ OK
 
 In order to use Olimex NB-IoT-Devkit with linux based OS you must have the following driver installed
 
-https://github.com/OLIMEX/ch340-dkms "
+https://github.com/OLIMEX/ch340-dkms
 
 To restore AT firmware on Olimex NB-IoT Devkit, please follow the instructions in the link bellow
 
