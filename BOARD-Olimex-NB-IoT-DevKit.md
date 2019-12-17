@@ -23,6 +23,7 @@ AT+CFUN=1
 AT+QSPCHSC=1
 
 //Set default APN for PDP context (required once)
+//This make auto connect to provider
 AT*MCGDEFCONT="IP","apn_from_operator" <---------- edit this
 
 //Reboot the module
