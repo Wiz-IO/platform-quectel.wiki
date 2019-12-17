@@ -61,6 +61,10 @@ To restore AT firmware on Olimex NB-IoT Devkit, please follow the instructions i
 
 https://github.com/OLIMEX/NB-IoT/tree/master/SOFTWARE/AT_restore_tool
 
+* [Windows](https://www.olimex.com/Products/Breadboarding/BB-CH340T/resources/CH341SER.zip)
+* [Linux](https://github.com/OLIMEX/ch340-dkms)
+* [Mac](https://www.olimex.com/Products/Breadboarding/BB-CH340T/resources/CH341SER_MAC.ZIP)
+* [Android](https://www.olimex.com/Products/Breadboarding/BB-CH340T/resources/CH341SER_ANDROID.ZIP)
 
 # ATTENTION
 
