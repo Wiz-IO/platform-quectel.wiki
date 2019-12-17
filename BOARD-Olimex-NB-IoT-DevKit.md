@@ -29,6 +29,10 @@ AT*MCGDEFCONT="IP","apn_from_operator" <---------- edit this
 //Reboot the module
 AT+QRST=1
 ```
+_if you forget this, send commands with an application_
+* Ql_RIL_SendATCmd( AT+QSPCHSC=1 .... )
+* Ql_RIL_SendATCmd( AT*MCGDEFCONT="IP" .... )
+
 
 **Test Connect**
 ```
