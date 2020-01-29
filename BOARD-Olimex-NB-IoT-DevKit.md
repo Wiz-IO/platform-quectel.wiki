@@ -40,8 +40,10 @@ _if you forget this, send commands with an application_
 
 **Test Connect**
 ```
-//Select band
-AT+QBAND=1,8
+//Select your band
+AT+QBAND=1,8 <----
+* 8:  900 MHz
+* 2: 1900 MHz
 
 AT+CEREG=5
 AT+CEREG=5OK
