@@ -6,3 +6,32 @@
 * Two last Quectel SDK _(now v1.4, v1.5)_
 * Arduino
 * * Four last firmwares _(now BC66NBR01A10, BC66NBR01A07, BC66NBR01A05, BC66NBR01A04)_
+
+
+```cpp
+#include <os_api.h>
+#include <stdio.h>
+#include <string>
+
+void foo(void)
+{
+    printf("Hello World");
+    std::string s = "We think in generalities, ";
+    s += "but we live in details.";
+    int res, sockfd = 0;
+    struct sockaddr_in serv_addr;
+    resolveAddress("wizio.eu", &serv_addr);
+    serv_addr.sin_family = AF_INET;
+    serv_addr.sin_port = htons(80);
+    sockfd = socket(AF_INET, SOCK_STREAM, 0);
+    if (sockfd >= 0)
+    {
+        if (0 == connect(sockfd, (struct sockaddr *)&serv_addr, sizeof(serv_addr)))
+        {
+            res = send(sockfd, s.c_str(), s.length(), 0);
+            printf("Sent %d", res);
+            closesocket(sockfd);
+        }
+    }
+}
+```
