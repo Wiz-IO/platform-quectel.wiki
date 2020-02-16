@@ -17,7 +17,7 @@
 
 void foo(void)
 {
-    printf("Hello World");
+    printf("[APP] Hello World");
     std::string s = "We think in generalities, ";
     s += "but we live in details.";
     int res, sockfd = 0;
@@ -37,12 +37,22 @@ void foo(void)
     }
 }
 
+void print_now()
+{ // http://www.cplusplus.com/reference/ctime/asctime/
+  time_t rawtime;
+  struct tm *timeinfo;
+  time(&rawtime);
+  timeinfo = localtime(&rawtime);
+  printf("\n[APP] Now is: %s", asctime(timeinfo));
+}
+
 void setup()
 {
   Serial.begin(115200, true); // enable printf
   Serial.printf("\n[APP] Quectel %s Arduino 2020 Georgi Angelov\n", os_api_get_firmware());
   do_connect(8, 0); // band & noSleep
   Serial.println("[APP] Net ready");
+  print_now();
 }
 
 void loop()
