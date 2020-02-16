@@ -3,10 +3,9 @@
 **Support:**
 * GCC C/C++ full ( as much as possible... unistd, printf, sockets... etc )
 * Quectel OpenCPU ( as is ) 
+* Arduino ( as is )
 * Two last Quectel SDK _(now v1.4, v1.5)_
-* Arduino
-* * Four last firmwares _(now BC66NBR01A10, BC66NBR01A07, BC66NBR01A05, BC66NBR01A04)_
-
+* Four last firmwares _(now BC66NBR01A10, BC66NBR01A07, BC66NBR01A05, BC66NBR01A04)_
 
 ```cpp
 /* Mix example */
