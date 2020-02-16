@@ -9,6 +9,8 @@
 
 
 ```cpp
+/* Mix example */
+#include <Arduino.h>
 #include <os_api.h>
 #include <stdio.h>
 #include <string>
@@ -33,5 +35,19 @@ void foo(void)
             closesocket(sockfd);
         }
     }
+}
+
+void setup()
+{
+  Serial.begin(115200, true); // enable printf
+  Serial.printf("\n[APP] Quectel %s Arduino 2020 Georgi Angelov\n", os_api_get_firmware());
+  do_connect(8, 0); // band & noSleep
+  Serial.println("[APP] Net ready");
+}
+
+void loop()
+{
+  foo();
+  delay(30000);
 }
 ```
