@@ -30,7 +30,7 @@ void foo(void)
         if (0 == connect(sockfd, (struct sockaddr *)&serv_addr, sizeof(serv_addr)))
         {
             res = send(sockfd, s.c_str(), s.length(), 0);
-            printf("Sent %d", res);
+            printf("Sent %d bytes\n", res);
             closesocket(sockfd);
         }
     }
