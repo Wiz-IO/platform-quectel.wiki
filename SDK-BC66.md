@@ -12,8 +12,8 @@
 * * BC66NBR01A04 ( old, not support OpenCPU functions )
 
 
+## Mix example
 ```cpp
-/* Mix example */
 #include <Arduino.h>
 #include <os_api.h>
 #include <stdio.h>
