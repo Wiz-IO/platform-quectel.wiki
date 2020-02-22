@@ -5,11 +5,9 @@
 * Quectel OpenCPU ( as is ) 
 * Arduino ( as is )
 * Two last Quectel SDK _( v1.5, v1.4 )_
-* Four last firmwares: 
+* Two last firmwares: 
 * * BC66NBR01A10 ( SDK 1.5 )
 * * BC66NBR01A07 ( SDK 1.4 )
-* * BC66NBR01A05 ( old, not support OpenCPU functions )
-* * BC66NBR01A04 ( old, not support OpenCPU functions )
 
 
 ## Mix example
