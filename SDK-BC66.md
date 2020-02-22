@@ -9,6 +9,14 @@
 * * BC66NBR01A10 ( SDK 1.5 )
 * * BC66NBR01A07 ( SDK 1.4 )
 
+**Еxtras:**
+* stdio ... printf, puts ... etc
+* unistd sockets
+* Basic pthreads
+* Small File System for setting files
+* HTTP/S client
+* MQTT/tls
+
 
 ## Mix example
 ```cpp
