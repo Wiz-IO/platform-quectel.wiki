@@ -74,7 +74,7 @@ void loop()
 
 ## OpenCPU
 * Create New **OpenCPU** Project, PIO will make basic C template...
-* By default some RIL functions is disabled, see your project/custom_feature_def.h
+* By default some RIL functions is disabled, see your **project/custom_feature_def.h**
 
 ## C++
 * Create New **OpenCPU** Project, PIO will make basic C template...
