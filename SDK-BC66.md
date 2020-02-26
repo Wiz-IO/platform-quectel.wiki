@@ -81,7 +81,7 @@ void loop()
 ```cpp
 #include <os_wizio.h>
 void proc_main_task(s32 taskId) {
-    os_init();
+    os_init();  // init cpp, see code
     ST_MSG msg;
     /* your code */
     while (1) {
@@ -112,5 +112,16 @@ upload_port   = COM3
 monitor_port  = COM3
 monitor_speed = 115200
 
+;   Change Quectel SDK, empty is SDK15 
+;board_build.sdk = SDK14 
 
+;   The Platform use "-specs=nano.specs", this key will enable full specs, if you need
+;board_build.disable_nano = 1
+
+; Other as PIO ... https://docs.platformio.org/en/latest/projectconf/section_env_build.html
+build_flags = 
+  -DSOME_KEY
+  -IC:/include/search/path
+  -LC:/library/search/path
+  -lLibName
 ```
