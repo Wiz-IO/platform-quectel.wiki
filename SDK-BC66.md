@@ -71,3 +71,21 @@ void loop()
   delay(30000);
 }
 ```
+
+## OpenCPU
+* Create New **OpenCPU** Project, PIO will make basic C template...
+
+## C++
+* Create New **OpenCPU** Project, PIO will make basic C template...
+* Rename main.c to main.cpp
+```cpp
+#include <os_wizio.h>
+void proc_main_task(s32 taskId)
+{
+    os_init();
+    /* your code */
+}
+```
+
+## Arduino
+* Create New **Arduino** Project
