@@ -118,10 +118,11 @@ monitor_speed = 115200
 ;   The Platform use "-specs=nano.specs", this key will enable full specs, if you need
 ;board_build.disable_nano = 1
 
-; Other as PIO ... https://docs.platformio.org/en/latest/projectconf/section_env_build.html
+;   Other flags as PIO 
+;   https://docs.platformio.org/en/latest/projectconf/section_env_build.html
 build_flags = 
   -DSOME_KEY
   -IC:/include/search/path
   -LC:/library/search/path
-  -lLibName
+  -lLibraryName
 ```
