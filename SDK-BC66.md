@@ -80,12 +80,37 @@ void loop()
 * Rename main.c to main.cpp
 ```cpp
 #include <os_wizio.h>
-void proc_main_task(s32 taskId)
-{
+void proc_main_task(s32 taskId) {
     os_init();
+    ST_MSG msg;
     /* your code */
+    while (1) {
+        Ql_OS_GetMessage(&msg);
+        switch (msg.message) {
+            /* your code */
+        }
+    }
 }
 ```
 
 ## Arduino
 * Create New **Arduino** Project
+```cpp
+#include <Arduino.h>
+void setup() { ... }
+void loop()  { ... }
+```
+
+## platformio.ini
+```ini
+[env:bc66]
+platform = quectel
+board = bc66
+framework = arduino
+
+upload_port   = COM3
+monitor_port  = COM3
+monitor_speed = 115200
+
+
+```
