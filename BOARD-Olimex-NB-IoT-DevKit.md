@@ -15,7 +15,7 @@
 ATI
 ATIQuectel_Ltd
 Quectel_BC66
-Revision: BC66NBR01A04
+Revision: BC66NBR01A10
 OK
 ```
 
@@ -79,38 +79,7 @@ https://github.com/OLIMEX/NB-IoT/tree/master/SOFTWARE/AT_restore_tool
 
 # Arduino
 Curently support firmwares 
-* BC66NBR01A04V01
-* BC66NBR01A05V01
-* **BC66NBR01A07 (recommended)**
+* BC66NBR01A04V10 **(recommended)**
+* BC66NBR01A05V07
+* [EXAMPLES](https://github.com/Wiz-IO/platformio-quectel-examples/tree/master/BC66_SDK)
 
-```ini
-[env:bc66]
-platform = quectel
-board = Olimex-NB-IoT-DevKit
-framework = arduino
-;board_build.firmware = BC66R01A07 ; default board firmware is A04
-upload_port = COM18
-monitor_port = COM18
-monitor_speed = 115200
-```
-
-[TEST EXAMPLE](https://github.com/Wiz-IO/platformio-quectel-examples/blob/master/Arduino/bc66/get_info/src/main.cpp)
-
-```
-Olimex-NB-IoT-DevKit
-Arduino      BC66NBR01A04
-IMEI         867997030329873
-UID          617711B0945FBC114EDCF9A30F35ECE5
-MCCMNC       28401
-IMSI         9284011911698783
-ICCID        89359011870169878300
-Rx level     -75 dbm
-Rx quality   0
-Rx access    6
-Cell cid     9610698
-Cell tac     199
-Cell mlts    "19/10/15,08:31:16+03", "DST +1 in use","A1 BG",0,"A1 BG",0,"+03"
-Elapsed: 2720 mili seconds
-```
-
-**Other examples:** [Arduino](https://github.com/Wiz-IO/platformio-quectel-examples/tree/master/Arduino/bc66)  [OpenCPU](https://github.com/Wiz-IO/platformio-quectel-examples/tree/master/OpenCPU/bc66)
