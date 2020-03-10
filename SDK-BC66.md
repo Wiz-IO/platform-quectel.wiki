@@ -132,5 +132,5 @@ build_flags =
 # Old Version 2.0.20 (for manual install)
 * Platform: https://github.com/Wiz-IO/platform-quectel/releases/tag/2.0.20
 * Framework: https://github.com/Wiz-IO/framework-quectel/releases/tag/2.0.20
-* Tools:
+* Tools: https://github.com/Wiz-IO/tool-quectel/releases/tag/2.0.20
 * Compiler:
