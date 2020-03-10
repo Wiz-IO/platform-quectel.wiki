@@ -4,19 +4,18 @@
 * GCC C/C++ FULL ( as much as possible... unistd, printf, sockets... etc )
 * Quectel OpenCPU ( as is ) 
 * Arduino ( as is )
-* Two last Quectel SDK _( v1.5, v1.4 )_
+* Last Quectel SDK v1.5
 * Two last firmwares: 
-* * BC66NBR01A10 ( SDK 1.5 )
+* * BC66NBR01A10 ( SDK 1.5 ) **recommended**
 * * BC66NBR01A07 ( SDK 1.4 )
 
 **Еxtras:**
 * stdio ... printf, puts ... etc
 * unistd sockets
 * Basic pthreads
-* Small File System for setting files
 * HTTP/S client
 * MQTT/tls
-
+* Small File System for setting files ( disabled for now )
 
 ## Mix example
 ```cpp
@@ -131,7 +130,7 @@ build_flags =
 ![Project](https://raw.githubusercontent.com/Wiz-IO/LIB/master/images/AZURE-QUECTEL-BC66-MQTT.jpg) 
 
 # Old Version 2.0.20 (for manual install)
+* Platform: https://github.com/Wiz-IO/platform-quectel/releases/tag/2.0.20
 * Framework: https://github.com/Wiz-IO/framework-quectel/releases/tag/2.0.20
-* Platform: 
 * Tools:
 * Compiler:
