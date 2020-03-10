@@ -16,6 +16,7 @@
 * HTTP/S client
 * MQTT/tls
 * Small File System for setting files ( disabled for now )
+* [EXAMPLES HERE](https://github.com/Wiz-IO/platformio-quectel-examples/tree/master/BC66_SDK)
 
 ## Mix example
 ```cpp
