@@ -133,4 +133,4 @@ build_flags =
 * Platform: https://github.com/Wiz-IO/platform-quectel/releases/tag/2.0.20
 * Framework: https://github.com/Wiz-IO/framework-quectel/releases/tag/2.0.20
 * Tools: https://github.com/Wiz-IO/tool-quectel/releases/tag/2.0.20
-* Compiler:
+* Compiler: https://dl.bintray.com/platformio/dl-packages/toolchain-gccarmnoneeabi-windows-1.70201.0.tar.gz
