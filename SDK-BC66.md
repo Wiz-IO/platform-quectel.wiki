@@ -113,7 +113,7 @@ monitor_port  = COM3
 monitor_speed = 115200
 
 ;   Change Quectel SDK, empty is SDK15 
-;board_build.sdk = SDK14 
+;board_build.sdk = for future 
 
 ;   The Platform use "-specs=nano.specs", this key will enable full specs, if you need
 ;board_build.disable_nano = 1
