@@ -1,4 +1,4 @@
-# New version comming soon...
+# New version
 
 **Support:**
 * GCC C/C++ FULL ( as much as possible... unistd, printf, sockets... etc )
