@@ -3,7 +3,7 @@
 **Support:**
 * GCC C/C++ FULL ( as much as possible... unistd, printf, sockets... etc )
 * Quectel OpenCPU ( as is ) 
-* Arduino ( as is )
+* Arduino ( as is ) ( not support older versions )
 * Last Quectel SDK v1.5
 * Two last firmwares: 
 * * BC66NBR01A10 ( SDK 1.5 ) **recommended**
