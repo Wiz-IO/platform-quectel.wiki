@@ -129,3 +129,9 @@ build_flags =
 ```
 
 ![Project](https://raw.githubusercontent.com/Wiz-IO/LIB/master/images/AZURE-QUECTEL-BC66-MQTT.jpg) 
+
+# Old Version 2.0.20 (for manual install)
+* Framework: https://github.com/Wiz-IO/framework-quectel/releases/tag/2.0.20
+* Platform: 
+* Tools:
+* Compiler:
