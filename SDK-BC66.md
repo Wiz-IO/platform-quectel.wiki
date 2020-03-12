@@ -6,7 +6,7 @@
 * Arduino ( as is ) ( not support older versions )
 * Last Quectel SDK v1.5
 * Two last firmwares: 
-* * BC66NBR01A10 ( SDK 1.5 ) **recommended**
+* * **BC66NBR01A10 ( SDK 1.5 ) recommended**
 * * BC66NBR01A07 ( SDK 1.4 )
 
 **Еxtras:**
