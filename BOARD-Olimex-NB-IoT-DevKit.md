@@ -60,7 +60,9 @@ In order to use Olimex NB-IoT-Devkit with Linux based OS you must have the follo
 
 https://github.com/OLIMEX/ch340-dkms
 
-To restore AT firmware on Olimex NB-IoT Devkit, please follow the instructions in the link bellow
+To restore AT firmware on Olimex NB-IoT Devkit... just reflash with firmware v10
+
+or follow the instructions in the link bellow
 
 https://github.com/OLIMEX/NB-IoT/tree/master/SOFTWARE/AT_restore_tool
 
