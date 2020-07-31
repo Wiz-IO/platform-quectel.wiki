@@ -1,3 +1,6 @@
+[31.07.2020]
+* Add BC66 (MT2625) CMSIS
+
 [10.03.2020]
 * New SDK for Quectel BC66
 
