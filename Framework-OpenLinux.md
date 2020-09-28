@@ -23,3 +23,18 @@ platform = quectel
 framework = openlinux
 board = ec2x
 ```
+
+```c
+#include <stdio.h>
+#include <unistd.h>
+
+int main(void)
+{
+    while (1)
+    {
+        printf("LOOP ");
+        sleep(4);
+    }
+    return 0;
+}
+```
