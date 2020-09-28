@@ -23,7 +23,7 @@ platform = quectel
 framework = openlinux
 board = ec2x
 ```
-
+## Basic example
 ```c
 #include <stdio.h>
 #include <unistd.h>
