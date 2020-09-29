@@ -32,7 +32,7 @@ int main(void)
 {
     while (1)
     {
-        printf("LOOP ");
+        printf("LOOP "); // result is in ADB shell
         sleep(4);
     }
     return 0;
