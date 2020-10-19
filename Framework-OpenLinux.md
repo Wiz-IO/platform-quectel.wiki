@@ -1,6 +1,6 @@
 ## OpenLinux and Arduino ( EC2x )
 
-* The framework make standart GNU application for Linux 2.6.x ( float-soft )
+* The framework make standart Linux/POSIX application for Linux 2.6.x ( float-soft ) executed inside module
 * [Module EC21](https://www.quectel.com/product/ec21.htm) (LTE + GPS)
 * [Module EC25](https://www.quectel.com/product/ec25.htm) (LTE + GPS)
 * [Quectel Support](https://www.quectel.com/support/contact.htm)
