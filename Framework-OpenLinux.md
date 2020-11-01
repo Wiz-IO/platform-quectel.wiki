@@ -19,14 +19,14 @@
 * All with OpenLinux SDK
 
 ## MANUAL Upload & Run via ADB
-* //// _Upload_
+* _Upload_
 * * **adb push app_name /home/root** 
-* //// _Change the access permissions and run aplication_
+* _Change the access permissions and run aplication_
 * * **adb shell**
 * * **cd /home/root**
 * * **chmod +x app_name** 
 * * **./app_name** 
-* //// _printf() result is in adb shell_
+* _printf() result is in adb shell_
 
 ## INI default
 ```ini
