@@ -10,7 +10,7 @@
 ## Install Notes
 **OpenLinux is very big for auto-install, so...**
 * Install [gcc-linaro_VERSION_arm-linux-gnueabi](https://releases.linaro.org/components/toolchain/binaries/7.2-2017.11/arm-linux-gnueabi/)  **SOFT FLOAT** or other arm-linux-gnueabi-sf
-* Open file C:\Users\USER_NAME\.platformio\packages\toolchain-gcc-ec25\package.json
+* Open file C:\Users\USER_NAME\ .platformio\packages\toolchain-gcc-ec25\package.json
 * Edit path to compiler folder "path": **"D:\\ARM\\gcc-linaro.....arm-linux-gnueabi"**
 
 ![path](https://raw.githubusercontent.com/Wiz-IO/LIB/master/images/open-linux-path.png)
