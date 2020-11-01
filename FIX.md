@@ -1,3 +1,6 @@
+[01.11.2020]
+* Add basic Arduino for EC25 ( Serial and Network )
+
 [31.07.2020]
 * Add BC66 (MT2625) CMSIS
 
