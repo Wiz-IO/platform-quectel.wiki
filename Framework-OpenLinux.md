@@ -21,7 +21,7 @@
 ## MANUAL Upload & Run via ADB
 * //// _Upload_
 * adb push app_name /home/root 
-* //// _Change the access permissions and run aplication _
+* //// _Change the access permissions and run aplication_
 * adb shell
 * cd /home/root
 * chmod +x app_name 
